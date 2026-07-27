@@ -1,9 +1,11 @@
 Supply Chain Delivery Performance Analytics
 
 📌 Project Overview
+
 This project analyzes a massive supply chain dataset (180,000+ rows) to identify delivery bottlenecks and compare real-world shipping times against strict regional targets. The goal is to highlight structural delivery failures and provide actionable intelligence to improve customer satisfaction.
 
 🛠️ Tech Stack & Skills Demonstrated
+
 Relational Database: PostgreSQL (Local Server Setup & Data Import)
 Data Extraction: SQL (Aggregation, Filtering, Joins, Table Creation)
 ETL Automation: Microsoft Excel Power Query (M Code, Automated Pipelines)
